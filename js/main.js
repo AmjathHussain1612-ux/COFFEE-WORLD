@@ -51,4 +51,38 @@ signupForm.addEventListener('submit', (event) => {
   signupForm.reset();
 });
 
+// Send footer enquiries through Web3Forms without navigating away from the website.
+const contactForm = document.querySelector('#contact-form');
+const contactFormMessage = document.querySelector('#contact-form-message');
+const contactSubmitButton = contactForm.querySelector('button[type="submit"]');
+contactForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!contactForm.checkValidity()) {
+    contactFormMessage.textContent = 'Please complete all fields with a valid email address.';
+    contactFormMessage.classList.add('error');
+    contactForm.querySelector(':invalid').focus();
+    return;
+  }
+  contactFormMessage.textContent = 'Sending your message...';
+  contactFormMessage.classList.remove('error');
+  contactSubmitButton.disabled = true;
+
+  try {
+    const response = await fetch(contactForm.action, {
+      method: 'POST',
+      body: new FormData(contactForm),
+      headers: { Accept: 'application/json' }
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) throw new Error(result.message || 'Unable to send your message.');
+    contactFormMessage.textContent = 'Thanks for your message — we will be in touch soon.';
+    contactForm.reset();
+  } catch (error) {
+    contactFormMessage.textContent = error.message || 'Something went wrong. Please email us instead.';
+    contactFormMessage.classList.add('error');
+  } finally {
+    contactSubmitButton.disabled = false;
+  }
+});
+
 document.querySelector('#year').textContent = new Date().getFullYear();
