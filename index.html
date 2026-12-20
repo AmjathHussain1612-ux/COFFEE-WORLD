@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Coffee World is your neighbourhood coffee house for carefully brewed coffee, all-day brunch, and unhurried moments." />
+  <meta name="theme-color" content="#2d1b16" />
+  <meta property="og:title" content="Coffee World | Good coffee, unhurried moments" />
+  <meta property="og:description" content="Carefully brewed coffee, fresh food, and a welcoming place to pause." />
+  <title>Coffee World | Good coffee, unhurried moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top" aria-label="Coffee World home">COFFEE <span>WORLD</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#space">Our space</a>
+        <a href="#visit">Visit us</a>
+        <a class="button button-small" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">EST. 2014 · YOUR NEIGHBOURHOOD CAFÉ</p>
+          <h1 id="hero-title">Good coffee.<br /><em>Unhurried moments.</em></h1>
+          <p class="hero-description">From the first pour to the last crumb, we make room for the little rituals that
+            make a day better.</p>
+          <div class="hero-actions">
+            <a class="button" href="#menu">Explore our menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#visit">Find your way here <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <div class="hero-image" role="img" aria-label="A latte with delicate coffee art on a café table"></div>
+          <div class="open-note"><span class="status-dot"></span> Open today · 7:30–20:00</div>
+          <p class="image-caption">A daily pause, made well.</p>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div>ESPRESSO · BRUNCH · COMMUNITY · ESPRESSO · BRUNCH · COMMUNITY · ESPRESSO · BRUNCH · COMMUNITY ·</div>
+      </div>
+    </section>
+
+    <section class="intro section" id="story" aria-labelledby="story-title">
+      <div class="container intro-grid">
+        <p class="eyebrow">WHY WE POUR</p>
+        <div>
+          <h2 id="story-title">A little bit of care goes into everything we make.</h2>
+          <p>We started Coffee World with a simple idea: serve excellent coffee in a space that feels like yours. Our
+            beans are roasted in small batches, our food is made fresh, and there is always a seat waiting for you.</p>
+          <a class="text-link" href="#contact">Meet the Coffee World team <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="values" aria-label="Our promises">
+      <div class="container values-grid">
+        <article><span class="value-number">01</span>
+          <h3>Thoughtful sourcing</h3>
+          <p>Seasonal beans from producers we know and respect.</p>
+        </article>
+        <article><span class="value-number">02</span>
+          <h3>Made daily</h3>
+          <p>Fresh bakes and bright, satisfying food from our kitchen.</p>
+        </article>
+        <article><span class="value-number">03</span>
+          <h3>Everyone welcome</h3>
+          <p>Come for a quick flat white or stay for the afternoon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE DAILY LINE-UP</p>
+            <h2 id="menu-title">Made for your moment.</h2>
+          </div>
+          <p>Whether you need a familiar favourite or something a little different, we have you covered.</p>
+        </div>
+        <div class="menu-controls" aria-label="Filter our menu">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="coffee" aria-pressed="false">Coffee</button>
+          <button class="filter-button" type="button" data-filter="food" aria-pressed="false">Food</button>
+          <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">Sweet things</button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-item" data-category="coffee">
+            <div><span class="menu-type">Coffee</span>
+              <h3>House Flat White</h3>
+              <p>Double espresso, silky steamed milk</p>
+            </div><strong>$4.50</strong>
+          </article>
+          <article class="menu-item" data-category="coffee">
+            <div><span class="menu-type">Coffee</span>
+              <h3>Slow Pour</h3>
+              <p>Rotating single origin, served black</p>
+            </div><strong>$5.00</strong>
+          </article>
+          <article class="menu-item" data-category="food">
+            <div><span class="menu-type">Brunch</span>
+              <h3>Garden Toast</h3>
+              <p>Smashed avocado, lemon, chilli, herbs</p>
+            </div><strong>$11.00</strong>
+          </article>
+          <article class="menu-item" data-category="food">
+            <div><span class="menu-type">Brunch</span>
+              <h3>Morning Bowl</h3>
+              <p>Yoghurt, seasonal fruit, house granola</p>
+            </div><strong>$10.00</strong>
+          </article>
+          <article class="menu-item" data-category="sweet">
+            <div><span class="menu-type">Bakes</span>
+              <h3>Almond Croissant</h3>
+              <p>Twice-baked, toasted almond frangipane</p>
+            </div><strong>$5.50</strong>
+          </article>
+          <article class="menu-item" data-category="sweet">
+            <div><span class="menu-type">Bakes</span>
+              <h3>Dark Chocolate Cookie</h3>
+              <p>Sea salt, 70% dark chocolate</p>
+            </div><strong>$3.50</strong>
+          </article>
+        </div>
+        <p class="menu-note">Sample menu · Ask our team about today’s specials and dietary options.</p>
+      </div>
+    </section>
+
+    <section class="space section" id="space" aria-labelledby="space-title">
+      <div class="container space-grid">
+        <div class="space-photo photo-one" role="img" aria-label="Coffee beans being poured into a grinder"></div>
+        <div class="space-content">
+          <p class="eyebrow">YOUR TABLE IS READY</p>
+          <h2 id="space-title">Bring your people, your book, or just yourself.</h2>
+          <p>Our doors are open for catch-ups, quiet solo mornings, and everything in between. Settle into a sunlit
+            corner, plug in at the communal table, or take your favourite cup to go.</p><a class="button button-light"
+            href="#visit">Plan your visit <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="space-photo photo-two" role="img" aria-label="Fresh pastries displayed in a cafe"></div>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit" aria-labelledby="visit-title">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">COME SAY HELLO</p>
+          <h2 id="visit-title">Find your new favourite corner.</h2><a class="map-card"
+            href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
+            aria-label="Open Coffee World location in Google Maps"><span class="map-pin"
+              aria-hidden="true">●</span><span>123 Market Lane<br />Your City, 10000</span><span
+              aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hours">
+          <h3>Opening hours</h3>
+          <dl>
+            <div>
+              <dt>Monday – Friday</dt>
+              <dd>7:30 – 20:00</dd>
+            </div>
+            <div>
+              <dt>Saturday</dt>
+              <dd>8:00 – 20:00</dd>
+            </div>
+            <div>
+              <dt>Sunday</dt>
+              <dd>8:00 – 17:00</dd>
+            </div>
+          </dl>
+          <p>Kitchen closes 30 minutes before the café.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">STAY IN THE LOOP</p>
+          <h2 id="contact-title">News, notes, and good things brewing.</h2>
+          <p>Occasional updates from our little corner of the world. No noise, just the nice stuff.</p>
+        </div>
+        <form class="signup-form" id="signup-form" novalidate>
+          <label for="email">Email address</label>
+          <div class="input-row"><input id="email" name="email" type="email" placeholder="you@example.com"
+              autocomplete="email" required /><button class="button" type="submit">Sign me up <span
+                aria-hidden="true">→</span></button></div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="logo" href="#top" aria-label="Back to top">COFFEE <span>WORLD</span></a>
+      <div class="social-links"><a href="#top" aria-label="Coffee World on Instagram">Instagram</a><a href="#top"
+          aria-label="Coffee World on Facebook">Facebook</a></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Coffee World. Made with care.</p><a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+
+</html>
